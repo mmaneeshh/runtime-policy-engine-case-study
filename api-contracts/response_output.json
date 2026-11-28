@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Runtime Policy Decision Output",
+  "type": "object",
+  "required": ["decision", "policy_evaluation_status"],
+  "properties": {
+    "decision": { 
+      "type": "string", 
+      "enum": ["ALLOW", "DENY", "FLAG"],
+      "description": "The final security decision"
+    },
+    "policy_evaluation_status": { 
+      "type": "string", 
+      "description": "Status of the policy evaluation (e.g., SUCCESS, ERROR)" 
+    },
+    "failure_category": { 
+      "type": "string", 
+      "description": "Category of failure if decision is DENY due to error (e.g., TIMEOUT, SCHEMA_MISMATCH)" 
+    }
+  }
+}
