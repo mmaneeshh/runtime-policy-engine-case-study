@@ -1,0 +1,12 @@
+{
+     "$schema": "http://json-schema.org/draft-07/schema#",
+     "title": "Runtime Request Input",
+     "type": "object",
+     "required": ["request_id", "user_id", "action", "timestamp"],
+     "properties": {
+       "request_id": { "type": "string", "description": "Unique identifier for the request" },
+       "user_id": { "type": "string", "description": "Identifier of the user initiating the request" },
+       "action": { "type": "string", "description": "The action being evaluated (e.g., read, write, delete)" },
+       "timestamp": { "type": "string", "format": "date-time" }
+     }
+   }
